@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GesConWIL - Gestión de Comunidad</title>
+    <link rel="icon" href="rascacielos.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <header>
+        <h1><span role="img" aria-label="Edificio">🏢</span> GesConWIL</h1>
+        
+        <div class="finca-selector-container">
+            <span id="finca-activa-nombre" class="finca-nombre-display">Cargando...</span>
+            <select id="finca-selector" onchange="seleccionarComunidad(this.value)">
+                </select>
+        </div>
+
+        <button onclick="guardarDatosLocal(true)">Guardar Datos</button>
+    </header>
+
+    <nav>
+        <button onclick="mostrarSeccion('comunidades')">Comunidades</button>
+        <button onclick="mostrarSeccion('propietarios')">Propietarios</button>
+        <button onclick="mostrarSeccion('contabilidad')">Contabilidad</button>
+        <button onclick="mostrarSeccion('informes')">Informes/Liquidación</button>
+        <button onclick="mostrarSeccion('backup')">Copia de Seguridad</button>
+    </nav>
+
+    <main class="contenedor">
+        
+        <section id="seccion-comunidades" class="contenido-seccion" style="display: none;">
+            <h3>Gestión de Comunidades/Fincas</h3>
+            
+            <button onclick="crearNuevaComunidad()" style="background-color: #28a745; color: white; font: bold; padding: 10px 15px; font-weight: bolder;">+ Crear Nueva Comunidad</button>
+
+            <hr>
+
+            <h4>Comunidades Registradas</h4>
+            <table id="tabla-comunidades">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </section>
+
+        <section id="seccion-propietarios" class="contenido-seccion" style="display: none;">
+            <h3>Gestión de Propietarios</h3>
+            
+            <h4>Añadir / Editar Propietario</h4>
+            <form id="form-propietario">
+                <label for="prop-nombre">Nombre:</label>
+                <input type="text" id="prop-nombre" required>
+                
+                <label for="prop-piso">Piso/Local:</label>
+                <input type="text" id="prop-piso" required>
+                
+                <label for="prop-participacion">Coeficiente de Participación (ej. 0.15 para 15%):</label>
+                <input type="number" id="prop-participacion" step="0.01" min="0" max="1" required>
+                
+                <button type="submit" id="btn-submit-propietario">Añadir Propietario</button>
+                <button type="button" id="btn-cancelar-propietario" style="background-color: #6c757d; display: none;" onclick="cancelarEdicionPropietario()">Cancelar Edición</button>
+            </form>
+
+            <hr>
+
+            <h4>Listado de Propietarios</h4>
+            <table id="tabla-propietarios">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Piso</th>
+                        <th>Participación</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </section>
+
+        <section id="seccion-contabilidad" class="contenido-seccion" style="display: none;">
+            <h3>Contabilidad y Movimientos</h3>
+
+            <div class="resumen-contable">
+                <p style="font-size: 1.1em;">Saldo Inicial del Ejercicio: 
+                    <span id="saldo-inicial-display">0.00 €</span> 
+                    <button onclick="editarSaldoInicial()" class="btn-pequeno-editar">Editar</button>
+                </p>
+                <p style="font-size: 1.2em; font-weight: bold;">Saldo Actual Total: <span id="saldo-actual">0.00 €</span></p>
+            </div>
+
+            <h4>Registrar / Editar Movimiento</h4>
+            <form id="form-movimiento">
+                <label for="mov-fecha">Fecha:</label>
+                <input type="date" id="mov-fecha" required>
+
+                <label for="mov-tipo">Tipo:</label>
+                <select id="mov-tipo" required>
+                    <option value="" disabled selected>Selecciona un tipo</option>
+                    <option value="Ingreso">Ingreso</option>
+                    <option value="Gasto">Gasto</option>
+                </select>
+
+                <label for="mov-concepto">Concepto:</label>
+                <input type="text" id="mov-concepto" required>
+                
+                <label for="mov-cantidad">Cantidad (€):</label>
+                <input type="number" id="mov-cantidad" step="0.01" min="0.01" required>
+                
+                <button type="submit" id="btn-submit-movimiento">Registrar Movimiento</button>
+                <button type="button" id="btn-cancelar-movimiento" style="background-color: #6c757d; display: none;" onclick="cancelarEdicionMovimiento()">Cancelar Edición</button>
+            </form>
+
+            <hr>
+
+            <h4>Filtro de Movimientos</h4>
+            <div id="filtro-movimientos" class="filtro-container">
+                <input type="text" id="filtro-concepto" placeholder="Buscar por concepto..." onkeyup="actualizarContabilidad()">
+                <select id="filtro-tipo" onchange="actualizarContabilidad()">
+                    <option value="">Mostrar todo (Ingreso/Gasto)</option>
+                    <option value="Ingreso">Solo Ingresos</option>
+                    <option value="Gasto">Solo Gastos</option>
+                </select>
+                <button onclick="document.getElementById('filtro-concepto').value=''; document.getElementById('filtro-tipo').value=''; actualizarContabilidad()">Limpiar Filtros</button>
+            </div>
+            
+            <h4>Historial de Movimientos</h4>
+            <table id="tabla-movimientos">
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Tipo</th>
+                        <th>Concepto</th>
+                        <th>Cantidad (€)</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </section>
+
+        <section id="seccion-informes" class="contenido-seccion" style="display: none;">
+            <h3>Liquidación Anual y Distribución de Cuotas</h3>
+            
+            <button onclick="generarLiquidacion()">Generar Informe de Distribución</button>
+            <button onclick="window.print()" class="btn-imprimir">Imprimir Informe Actual</button>
+
+            <hr>
+            
+            <div class="informe-imprimible"> 
+                <h4 class="titulo-informe">Informe de Liquidación de Cuentas</h4>
+                
+                <p style="font-size: 1.1em;">Saldo Total del Ejercicio: <span id="saldo-liquidacion" style="font-weight: bold;">0.00 €</span></p>
+                <p style="font-size: 1.1em; font-weight: bold;" id="accion-liquidacion">Presiona "Generar Informe" para calcular la liquidación.</p>
+
+                <h4>Distribución por Propietario</h4>
+                <table id="tabla-liquidacion">
+                    <thead>
+                        <tr>
+                            <th>Piso/Local</th>
+                            <th>Propietario</th>
+                            <th>Participación</th>
+                            <th>Cuota (€)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <section id="seccion-backup" class="contenido-seccion" style="display: none;">
+            <h3>Copias de Seguridad de Datos Globales</h3>
+            <p>Estas funciones gestionan **TODAS** las comunidades registradas en tu navegador.</p>
+            <hr>
+
+            <h4>1. Exportar (Guardar Copia GLOBAL)</h4>
+            <p>Descarga un archivo **JSON** con todos tus datos (todas las comunidades, propietarios y movimientos). Guárdalo en un lugar seguro.</p>
+            <button onclick="exportarCopiaSeguridad()">Descargar Copia de Seguridad GLOBAL</button>
+
+            <hr>
+
+            <h4>2. Importar (Cargar Copia GLOBAL)</h4>
+            <p>Sube un archivo **JSON** de copia de seguridad GLOBAL. **¡ADVERTENCIA!** Esto reemplazará todos los datos actuales en tu navegador.</p>
+            <input type="file" id="archivoBackup" accept=".json">
+            <button onclick="cargarCopiaSeguridad()">Cargar y Reemplazar Datos GLOBAL</button>
+            
+            <hr>
+
+            <h4>3. Cierre de Ejercicio Contable de la Comunidad Activa</h4>
+            <p style="color: red; font-weight: bold;">¡ADVERTENCIA CRÍTICA!</p>
+            <p>Esta acción **eliminará permanentemente TODOS los movimientos** de la **Comunidad Seleccionada** para comenzar un nuevo ejercicio.</p>
+            <p>Asegúrate de haber **EXPORTADO una copia de seguridad** (Punto 1) antes de continuar.</p>
+            <button onclick="cerrarEjercicioContable()" style="background-color: darkred;">CERRAR EJERCICIO Y BORRAR MOVIMIENTOS</button>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Icono del edificio creado por <a href="https://www.flaticon.es/iconos-gratis/edificios" title="edificios iconos">Freepik - Flaticon</a>.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

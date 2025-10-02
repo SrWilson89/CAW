@@ -1,0 +1,355 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative; 
+}
+/* Estilos para el encabezado del H1 */
+header h1 { 
+    margin: 0; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    margin-bottom: 5px;
+} 
+header h1 span { 
+    margin-right: 10px; 
+    font-size: 1.5em; 
+} 
+
+/* --- NUEVOS ESTILOS PARA EL SELECTOR DE FINCA --- */
+.finca-selector-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#finca-activa-nombre {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-right: 15px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+#finca-selector {
+    padding: 8px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: white;
+    color: #333;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* --- FIN NUEVOS ESTILOS --- */
+
+
+/* Estilo para el botón de Guardar Datos en la cabecera */
+header button {
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    position: absolute; 
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto; 
+    display: inline-block;
+}
+
+nav { 
+    background-color: #444; 
+    overflow: hidden; 
+    text-align: center;
+}
+nav button {
+    display: inline-block; 
+    background-color: #444;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav button:hover {
+    background-color: #003d80;
+}
+
+nav button:disabled {
+    background-color: #555 !important;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+main.contenedor {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.contenido-seccion {
+    margin-top: 20px;
+    padding: 20px; 
+    background-color: white; 
+    border-radius: 8px; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+    margin-bottom: 20px;
+}
+
+/* Estilos de Formularios */
+form label { 
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: bold;
+}
+form input:not([type="submit"]):not([type="file"]), 
+form select {
+    display: block; 
+    width: 100%; 
+    padding: 10px;
+    margin-bottom: 15px; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+form button[type="submit"], 
+form button:not(.btn-pequeno-editar):not(.btn-imprimir):not(.filtro-container button) {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 4px;
+    width: 100%; 
+    margin-bottom: 10px;
+    font-weight: bolder
+}
+/* Estilos para botones de tabla y gestión de comunidades */
+#tabla-comunidades button, #tabla-propietarios button, #tabla-movimientos button {
+    width: auto !important;
+    display: inline-block !important;
+    margin-bottom: 0 !important;
+    margin-right: 5px;
+    padding: 5px 10px !important;
+    font-size: 0.9em;
+    background-color: orange; /* Color por defecto para editar/seleccionar */
+    color: white;
+    border: none;
+    font-weight: bolder;
+}
+#tabla-comunidades button:first-of-type {
+    background-color: #007bff;
+}
+#tabla-comunidades button:last-of-type {
+    background-color: red;
+}
+
+
+form button:hover {
+    filter: brightness(1.1);
+}
+
+/* Estilos para el botón de Cancelar en edición */
+#btn-cancelar-propietario, #btn-cancelar-movimiento {
+    background-color: #6c757d !important;
+}
+
+/* Estilos de Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ccc;
+    margin: 20px 0;
+}
+
+/* Estilos para los bloques de resumen */
+.resumen-contable, .resumen-liquidacion {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-left: 5px solid #007bff;
+    background-color: #f9f9f9;
+    margin-bottom: 20px;
+}
+
+/* ESTILOS PARA EDICIÓN DE SALDO INICIAL */
+.btn-pequeno-editar {
+    background-color: #ffc107; 
+    color: #333;
+    padding: 5px 10px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    width: auto; 
+    font-size: 0.9em;
+}
+.btn-pequeno-editar:hover {
+    background-color: #e0a800;
+}
+
+/* Estilos del Footer para la Atribución */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8em;
+    color: #777; 
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+}
+footer a {
+    color: #777;
+    text-decoration: none;
+}
+footer a:hover {
+    color: #555;
+    text-decoration: underline;
+}
+
+/* Estilo para el botón crítico de CERRAR EJERCICIO */
+.contenido-seccion button[onclick="cerrarEjercicioContable()"] {
+    background-color: darkred !important;
+    color: white !important;
+    padding: 10px 15px !important;
+    width: auto !important;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* --- ESTILOS DE FILTRADO DE MOVIMIENTOS --- */
+
+.filtro-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #f7f7f7;
+}
+
+#filtro-concepto {
+    flex-grow: 1; 
+    margin-bottom: 0 !important; 
+}
+
+#filtro-tipo {
+    width: 250px; 
+    margin-bottom: 0 !important;
+}
+
+.filtro-container button {
+    width: auto !important;
+    padding: 8px 15px !important;
+    background-color: #6c757d !important; 
+    color: white !important;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.filtro-container button:hover {
+    background-color: #5a6268 !important;
+}
+
+/* --- ESTILOS PARA IMPRESIÓN (@media print) --- */
+
+@media print {
+    /* Oculta la cabecera, navegación, contenedores de filtros y el pie de página */
+    header, nav, .contenedor > hr, .btn-imprimir, 
+    #filtro-movimientos, footer, .resumen-contable, 
+    #seccion-informes button, 
+    .contenido-seccion:not(#seccion-informes) {
+        display: none !important;
+    }
+
+    /* Asegura que solo se muestre el informe de liquidación */
+    .contenedor {
+        width: 100% !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+    }
+    
+    /* Muestra solo la sección de informes */
+    #seccion-informes {
+        display: block !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+    }
+
+    /* Estilos básicos para las tablas impresas */
+    #tabla-liquidacion {
+        border-collapse: collapse;
+        width: 100%;
+    }
+    #tabla-liquidacion th, #tabla-liquidacion td {
+        border: 1px solid #000;
+        padding: 8px;
+    }
+
+    /* Mejora la presentación del título del informe */
+    .titulo-informe {
+        text-align: center;
+        margin-top: 0;
+        padding-top: 10px;
+        color: #333;
+    }
+}
+
+/* Estilo para el botón de imprimir en pantalla */
+.btn-imprimir {
+    background-color: #5bc0de !important; 
+    color: white !important;
+    padding: 10px 15px !important;
+    margin-left: 10px;
+    width: auto !important;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-imprimir:hover {
+    background-color: #31b0d5 !important;
+}

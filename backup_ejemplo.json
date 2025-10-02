@@ -1,0 +1,868 @@
+{
+  "nextFincaId": 6,
+  "fincas": [
+    {
+      "id": 1,
+      "nombre": "Edificio Residencial Plaza Mayor - C/ Gran Vía 45",
+      "nextPropietarioId": 13,
+      "nextMovimientoId": 51,
+      "saldoInicial": 3250.50,
+      "ejercicioActual": "2025",
+      "fechaConstitucion": "1985-06-15",
+      "cif": "H12345678",
+      "administrador": "Juan Pérez Administración",
+      "propietarios": [
+        {
+          "id": 1,
+          "nombre": "Ana García Martínez",
+          "piso": "1A",
+          "participacion": 0.08,
+          "email": "ana.garcia@email.com",
+          "telefono": "666123456",
+          "moroso": false
+        },
+        {
+          "id": 2,
+          "nombre": "Roberto Fuentes Silva",
+          "piso": "1B",
+          "participacion": 0.08,
+          "email": "roberto.fuentes@email.com",
+          "telefono": "677234567",
+          "moroso": false
+        },
+        {
+          "id": 3,
+          "nombre": "Carmen Rodríguez López",
+          "piso": "2A",
+          "participacion": 0.08,
+          "email": "carmen.rodriguez@email.com",
+          "telefono": "688345678",
+          "moroso": false
+        },
+        {
+          "id": 4,
+          "nombre": "José María Santos",
+          "piso": "2B",
+          "participacion": 0.08,
+          "email": "josemaria.santos@email.com",
+          "telefono": "699456789",
+          "moroso": true
+        },
+        {
+          "id": 5,
+          "nombre": "Laura Fernández Ruiz",
+          "piso": "3A",
+          "participacion": 0.08,
+          "email": "laura.fernandez@email.com",
+          "telefono": "611567890",
+          "moroso": false
+        },
+        {
+          "id": 6,
+          "nombre": "Miguel Ángel Torres",
+          "piso": "3B",
+          "participacion": 0.08,
+          "email": "miguel.torres@email.com",
+          "telefono": "622678901",
+          "moroso": false
+        },
+        {
+          "id": 7,
+          "nombre": "Patricia Jiménez Mora",
+          "piso": "4A",
+          "participacion": 0.08,
+          "email": "patricia.jimenez@email.com",
+          "telefono": "633789012",
+          "moroso": false
+        },
+        {
+          "id": 8,
+          "nombre": "David Castillo Pérez",
+          "piso": "4B",
+          "participacion": 0.08,
+          "email": "david.castillo@email.com",
+          "telefono": "644890123",
+          "moroso": false
+        },
+        {
+          "id": 9,
+          "nombre": "Farmacia San Miguel SL",
+          "piso": "Bajo A",
+          "participacion": 0.12,
+          "email": "farmacia.sanmiguel@email.com",
+          "telefono": "915001234",
+          "moroso": false
+        },
+        {
+          "id": 10,
+          "nombre": "Cafetería El Rincón CB",
+          "piso": "Bajo B",
+          "participacion": 0.12,
+          "email": "elrincon.cafe@email.com",
+          "telefono": "915002345",
+          "moroso": false
+        },
+        {
+          "id": 11,
+          "nombre": "Inversiones García y Asociados SL",
+          "piso": "Ático 1",
+          "participacion": 0.06,
+          "email": "inversiones.garcia@email.com",
+          "telefono": "915003456",
+          "moroso": false
+        },
+        {
+          "id": 12,
+          "nombre": "Elena Moreno Vega",
+          "piso": "Ático 2",
+          "participacion": 0.06,
+          "email": "elena.moreno@email.com",
+          "telefono": "655901234",
+          "moroso": false
+        }
+      ],
+      "movimientos": [
+        {
+          "id": 1,
+          "fecha": "2025-01-02",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Enero - Viviendas",
+          "cantidad": 1200.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 2,
+          "fecha": "2025-01-02",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Enero - Locales",
+          "cantidad": 360.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 3,
+          "fecha": "2025-01-08",
+          "tipo": "Gasto",
+          "concepto": "Factura Agua (Diciembre 2024) - Canal Isabel II",
+          "cantidad": 245.80,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 4,
+          "fecha": "2025-01-10",
+          "tipo": "Gasto",
+          "concepto": "Factura Electricidad Zonas Comunes (Diciembre) - Iberdrola",
+          "cantidad": 178.50,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 5,
+          "fecha": "2025-01-15",
+          "tipo": "Gasto",
+          "concepto": "Mantenimiento Ascensores - Otis España SA",
+          "cantidad": 420.00,
+          "categoria": "Mantenimiento"
+        },
+        {
+          "id": 6,
+          "fecha": "2025-01-18",
+          "tipo": "Gasto",
+          "concepto": "Limpieza Enero - Limpiezas CleanPro SL",
+          "cantidad": 680.00,
+          "categoria": "Servicios"
+        },
+        {
+          "id": 7,
+          "fecha": "2025-01-22",
+          "tipo": "Gasto",
+          "concepto": "Seguro Comunidad - Prima Anual - Mapfre",
+          "cantidad": 1250.00,
+          "categoria": "Seguros"
+        },
+        {
+          "id": 8,
+          "fecha": "2025-01-25",
+          "tipo": "Gasto",
+          "concepto": "Reparación Puerta Principal - Cerrajería Segura",
+          "cantidad": 385.50,
+          "categoria": "Reparaciones"
+        },
+        {
+          "id": 9,
+          "fecha": "2025-02-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Febrero - Viviendas",
+          "cantidad": 1200.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 10,
+          "fecha": "2025-02-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Febrero - Locales",
+          "cantidad": 360.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 11,
+          "fecha": "2025-02-05",
+          "tipo": "Gasto",
+          "concepto": "Factura Agua (Enero 2025)",
+          "cantidad": 228.40,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 12,
+          "fecha": "2025-02-08",
+          "tipo": "Gasto",
+          "concepto": "Factura Electricidad (Enero)",
+          "cantidad": 195.30,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 13,
+          "fecha": "2025-02-12",
+          "tipo": "Ingreso",
+          "concepto": "Derrama Extraordinaria - Obras Fachada (1ª Fase)",
+          "cantidad": 3500.00,
+          "categoria": "Derramas"
+        },
+        {
+          "id": 14,
+          "fecha": "2025-02-15",
+          "tipo": "Gasto",
+          "concepto": "Limpieza Febrero",
+          "cantidad": 680.00,
+          "categoria": "Servicios"
+        },
+        {
+          "id": 15,
+          "fecha": "2025-02-20",
+          "tipo": "Gasto",
+          "concepto": "Jardinería - Poda y Mantenimiento - Jardines Verdes",
+          "cantidad": 320.00,
+          "categoria": "Jardinería"
+        },
+        {
+          "id": 16,
+          "fecha": "2025-02-25",
+          "tipo": "Gasto",
+          "concepto": "Reparación Instalación Eléctrica Portal - ElectroRep",
+          "cantidad": 540.00,
+          "categoria": "Reparaciones"
+        },
+        {
+          "id": 17,
+          "fecha": "2025-03-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Marzo - Viviendas",
+          "cantidad": 1200.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 18,
+          "fecha": "2025-03-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Marzo - Locales",
+          "cantidad": 360.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 19,
+          "fecha": "2025-03-05",
+          "tipo": "Gasto",
+          "concepto": "Factura Agua (Febrero 2025)",
+          "cantidad": 238.90,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 20,
+          "fecha": "2025-03-08",
+          "tipo": "Gasto",
+          "concepto": "Factura Electricidad (Febrero)",
+          "cantidad": 182.75,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 21,
+          "fecha": "2025-03-12",
+          "tipo": "Gasto",
+          "concepto": "Obras Rehabilitación Fachada - 1º Pago - Construcciones Pérez SA",
+          "cantidad": 4200.00,
+          "categoria": "Obras"
+        },
+        {
+          "id": 22,
+          "fecha": "2025-03-15",
+          "tipo": "Gasto",
+          "concepto": "Limpieza Marzo",
+          "cantidad": 680.00,
+          "categoria": "Servicios"
+        },
+        {
+          "id": 23,
+          "fecha": "2025-03-18",
+          "tipo": "Gasto",
+          "concepto": "Desinsectación y Desratización - Sanidad Total",
+          "cantidad": 180.00,
+          "categoria": "Servicios"
+        },
+        {
+          "id": 24,
+          "fecha": "2025-03-22",
+          "tipo": "Ingreso",
+          "concepto": "Alquiler Trastero Comunitario - Trimestre",
+          "cantidad": 225.00,
+          "categoria": "Otros Ingresos"
+        },
+        {
+          "id": 25,
+          "fecha": "2025-03-28",
+          "tipo": "Gasto",
+          "concepto": "Revisión Extintores - Anual - Extintores Seguridad SL",
+          "cantidad": 145.00,
+          "categoria": "Mantenimiento"
+        },
+        {
+          "id": 26,
+          "fecha": "2025-04-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Abril - Viviendas",
+          "cantidad": 1200.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 27,
+          "fecha": "2025-04-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Abril - Locales",
+          "cantidad": 360.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 28,
+          "fecha": "2025-04-05",
+          "tipo": "Gasto",
+          "concepto": "Factura Agua (Marzo 2025)",
+          "cantidad": 251.30,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 29,
+          "fecha": "2025-04-08",
+          "tipo": "Gasto",
+          "concepto": "Factura Electricidad (Marzo)",
+          "cantidad": 168.90,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 30,
+          "fecha": "2025-04-10",
+          "tipo": "Gasto",
+          "concepto": "Mantenimiento Ascensores - Trimestral",
+          "cantidad": 420.00,
+          "categoria": "Mantenimiento"
+        },
+        {
+          "id": 31,
+          "fecha": "2025-04-12",
+          "tipo": "Ingreso",
+          "concepto": "Derrama Extraordinaria - Obras Fachada (2ª Fase)",
+          "cantidad": 3500.00,
+          "categoria": "Derramas"
+        },
+        {
+          "id": 32,
+          "fecha": "2025-04-15",
+          "tipo": "Gasto",
+          "concepto": "Limpieza Abril",
+          "cantidad": 680.00,
+          "categoria": "Servicios"
+        },
+        {
+          "id": 33,
+          "fecha": "2025-04-18",
+          "tipo": "Gasto",
+          "concepto": "Obras Rehabilitación Fachada - 2º Pago",
+          "cantidad": 4200.00,
+          "categoria": "Obras"
+        },
+        {
+          "id": 34,
+          "fecha": "2025-04-22",
+          "tipo": "Gasto",
+          "concepto": "Pintura Portal y Escaleras - Pinturas Artísticas SL",
+          "cantidad": 890.00,
+          "categoria": "Obras Menores"
+        },
+        {
+          "id": 35,
+          "fecha": "2025-04-25",
+          "tipo": "Gasto",
+          "concepto": "Reparación Canalones Tejado - Cubiertas y Más",
+          "cantidad": 425.00,
+          "categoria": "Reparaciones"
+        },
+        {
+          "id": 36,
+          "fecha": "2025-05-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Mayo - Viviendas",
+          "cantidad": 1200.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 37,
+          "fecha": "2025-05-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Mayo - Locales",
+          "cantidad": 360.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 38,
+          "fecha": "2025-05-05",
+          "tipo": "Gasto",
+          "concepto": "Factura Agua (Abril 2025)",
+          "cantidad": 234.60,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 39,
+          "fecha": "2025-05-08",
+          "tipo": "Gasto",
+          "concepto": "Factura Electricidad (Abril)",
+          "cantidad": 172.40,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 40,
+          "fecha": "2025-05-15",
+          "tipo": "Gasto",
+          "concepto": "Limpieza Mayo",
+          "cantidad": 680.00,
+          "categoria": "Servicios"
+        },
+        {
+          "id": 41,
+          "fecha": "2025-05-20",
+          "tipo": "Gasto",
+          "concepto": "Jardinería - Plantas Nuevas Zona Común",
+          "cantidad": 380.00,
+          "categoria": "Jardinería"
+        },
+        {
+          "id": 42,
+          "fecha": "2025-05-25",
+          "tipo": "Gasto",
+          "concepto": "Obras Rehabilitación Fachada - Pago Final",
+          "cantidad": 3800.00,
+          "categoria": "Obras"
+        },
+        {
+          "id": 43,
+          "fecha": "2025-05-28",
+          "tipo": "Ingreso",
+          "concepto": "Subvención Ayuntamiento - Rehabilitación Edificios",
+          "cantidad": 2000.00,
+          "categoria": "Subvenciones"
+        },
+        {
+          "id": 44,
+          "fecha": "2025-06-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Junio - Viviendas",
+          "cantidad": 1200.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 45,
+          "fecha": "2025-06-01",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Ordinarias Junio - Locales",
+          "cantidad": 360.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 46,
+          "fecha": "2025-06-05",
+          "tipo": "Gasto",
+          "concepto": "Factura Agua (Mayo 2025)",
+          "cantidad": 248.20,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 47,
+          "fecha": "2025-06-08",
+          "tipo": "Gasto",
+          "concepto": "Factura Electricidad (Mayo)",
+          "cantidad": 185.60,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 48,
+          "fecha": "2025-06-12",
+          "tipo": "Gasto",
+          "concepto": "Instalación Sistema Videoportero Digital - Fermax",
+          "cantidad": 1580.00,
+          "categoria": "Mejoras"
+        },
+        {
+          "id": 49,
+          "fecha": "2025-06-15",
+          "tipo": "Gasto",
+          "concepto": "Limpieza Junio",
+          "cantidad": 680.00,
+          "categoria": "Servicios"
+        },
+        {
+          "id": 50,
+          "fecha": "2025-06-20",
+          "tipo": "Gasto",
+          "concepto": "Certificación Energética Edificio - Técnicos CEE",
+          "cantidad": 320.00,
+          "categoria": "Servicios Profesionales"
+        }
+      ],
+      "notas": [
+        "Ejercicio 2025 - Obras importantes de rehabilitación de fachada finalizadas en mayo",
+        "Derrama extraordinaria aprobada en Junta Ordinaria del 15/01/2025 por importe de 7.000€",
+        "Subvención municipal recibida: 2.000€ para mejora de eficiencia energética",
+        "Instalado nuevo sistema de videoportero digital con app móvil",
+        "Pendiente: Propietario 2B (José María Santos) - 2 mensualidades atrasadas"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Urbanización Jardines del Norte - Fase II",
+      "nextPropietarioId": 9,
+      "nextMovimientoId": 31,
+      "saldoInicial": 8500.00,
+      "ejercicioActual": "2025",
+      "fechaConstitucion": "2010-03-20",
+      "cif": "H87654321",
+      "administrador": "Administraciones Costa SL",
+      "propietarios": [
+        {
+          "id": 1,
+          "nombre": "Carlos Vázquez Moreno",
+          "piso": "Chalet 5",
+          "participacion": 0.125,
+          "email": "carlos.vazquez@email.com",
+          "telefono": "666777888",
+          "moroso": false
+        },
+        {
+          "id": 2,
+          "nombre": "Elena Ruiz Campos",
+          "piso": "Chalet 9",
+          "participacion": 0.125,
+          "email": "elena.ruiz@email.com",
+          "telefono": "677888999",
+          "moroso": false
+        },
+        {
+          "id": 3,
+          "nombre": "Francisco Gómez Sanz",
+          "piso": "Chalet 12",
+          "participacion": 0.125,
+          "email": "francisco.gomez@email.com",
+          "telefono": "688999000",
+          "moroso": false
+        },
+        {
+          "id": 4,
+          "nombre": "Isabel Martín Herrero",
+          "piso": "Chalet 15",
+          "participacion": 0.125,
+          "email": "isabel.martin@email.com",
+          "telefono": "699000111",
+          "moroso": false
+        },
+        {
+          "id": 5,
+          "nombre": "Pedro Sánchez Díaz",
+          "piso": "Chalet 18",
+          "participacion": 0.125,
+          "email": "pedro.sanchez@email.com",
+          "telefono": "611222333",
+          "moroso": true
+        },
+        {
+          "id": 6,
+          "nombre": "Lucía Fernández Gil",
+          "piso": "Chalet 21",
+          "participacion": 0.125,
+          "email": "lucia.fernandez@email.com",
+          "telefono": "622333444",
+          "moroso": false
+        },
+        {
+          "id": 7,
+          "nombre": "Antonio Ramírez Castro",
+          "piso": "Chalet 24",
+          "participacion": 0.125,
+          "email": "antonio.ramirez@email.com",
+          "telefono": "633444555",
+          "moroso": false
+        },
+        {
+          "id": 8,
+          "nombre": "Mónica Torres Blanco",
+          "piso": "Chalet 27",
+          "participacion": 0.125,
+          "email": "monica.torres@email.com",
+          "telefono": "644555666",
+          "moroso": false
+        }
+      ],
+      "movimientos": [
+        {
+          "id": 1,
+          "fecha": "2025-01-10",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Trimestrales 1T - Chalets 5, 9, 12, 15",
+          "cantidad": 2000.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 2,
+          "fecha": "2025-01-12",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Trimestrales 1T - Chalets 21, 24, 27",
+          "cantidad": 1500.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 3,
+          "fecha": "2025-01-20",
+          "tipo": "Gasto",
+          "concepto": "Mantenimiento Piscina Comunitaria - Enero - AquaClean",
+          "cantidad": 320.00,
+          "categoria": "Piscina"
+        },
+        {
+          "id": 4,
+          "fecha": "2025-01-25",
+          "tipo": "Gasto",
+          "concepto": "Jardinería Zonas Comunes - Enero - Jardines Premium",
+          "cantidad": 850.00,
+          "categoria": "Jardinería"
+        },
+        {
+          "id": 5,
+          "fecha": "2025-02-05",
+          "tipo": "Gasto",
+          "concepto": "Reparación Puerta Acceso Principal - Automatismos Norte",
+          "cantidad": 680.00,
+          "categoria": "Reparaciones"
+        },
+        {
+          "id": 6,
+          "fecha": "2025-02-10",
+          "tipo": "Gasto",
+          "concepto": "Electricidad Zonas Comunes - Enero - Endesa",
+          "cantidad": 245.00,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 7,
+          "fecha": "2025-02-15",
+          "tipo": "Gasto",
+          "concepto": "Agua Zonas Comunes y Piscina - Enero",
+          "cantidad": 380.00,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 8,
+          "fecha": "2025-02-20",
+          "tipo": "Gasto",
+          "concepto": "Mantenimiento Piscina - Febrero",
+          "cantidad": 320.00,
+          "categoria": "Piscina"
+        },
+        {
+          "id": 9,
+          "fecha": "2025-02-25",
+          "tipo": "Gasto",
+          "concepto": "Jardinería Zonas Comunes - Febrero",
+          "cantidad": 850.00,
+          "categoria": "Jardinería"
+        },
+        {
+          "id": 10,
+          "fecha": "2025-03-05",
+          "tipo": "Gasto",
+          "concepto": "Seguridad Privada - Mes de Febrero - Securitas",
+          "cantidad": 1200.00,
+          "categoria": "Seguridad"
+        },
+        {
+          "id": 11,
+          "fecha": "2025-03-08",
+          "tipo": "Gasto",
+          "concepto": "Electricidad Zonas Comunes - Febrero",
+          "cantidad": 238.00,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 12,
+          "fecha": "2025-03-12",
+          "tipo": "Gasto",
+          "concepto": "Agua Zonas Comunes - Febrero",
+          "cantidad": 365.00,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 13,
+          "fecha": "2025-03-15",
+          "tipo": "Ingreso",
+          "concepto": "Derrama Extraordinaria - Renovación Sistema Riego",
+          "cantidad": 4000.00,
+          "categoria": "Derramas"
+        },
+        {
+          "id": 14,
+          "fecha": "2025-03-20",
+          "tipo": "Gasto",
+          "concepto": "Instalación Sistema Riego Automático - IrrigaTech",
+          "cantidad": 5200.00,
+          "categoria": "Mejoras"
+        },
+        {
+          "id": 15,
+          "fecha": "2025-03-22",
+          "tipo": "Gasto",
+          "concepto": "Mantenimiento Piscina - Marzo",
+          "cantidad": 320.00,
+          "categoria": "Piscina"
+        },
+        {
+          "id": 16,
+          "fecha": "2025-03-28",
+          "tipo": "Gasto",
+          "concepto": "Jardinería Zonas Comunes - Marzo",
+          "cantidad": 850.00,
+          "categoria": "Jardinería"
+        },
+        {
+          "id": 17,
+          "fecha": "2025-04-02",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Trimestrales 2T - Chalets 5, 9, 12, 15",
+          "cantidad": 2000.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 18,
+          "fecha": "2025-04-05",
+          "tipo": "Ingreso",
+          "concepto": "Cuotas Trimestrales 2T - Chalets 21, 24, 27",
+          "cantidad": 1500.00,
+          "categoria": "Cuotas Ordinarias"
+        },
+        {
+          "id": 19,
+          "fecha": "2025-04-08",
+          "tipo": "Gasto",
+          "concepto": "Seguridad Privada - Marzo",
+          "cantidad": 1200.00,
+          "categoria": "Seguridad"
+        },
+        {
+          "id": 20,
+          "fecha": "2025-04-10",
+          "tipo": "Gasto",
+          "concepto": "Electricidad Zonas Comunes - Marzo",
+          "cantidad": 252.00,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 21,
+          "fecha": "2025-04-12",
+          "tipo": "Gasto",
+          "concepto": "Agua Zonas Comunes - Marzo",
+          "cantidad": 398.00,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 22,
+          "fecha": "2025-04-18",
+          "tipo": "Gasto",
+          "concepto": "Mantenimiento Piscina - Abril - Preparación Temporada",
+          "cantidad": 580.00,
+          "categoria": "Piscina"
+        },
+        {
+          "id": 23,
+          "fecha": "2025-04-22",
+          "tipo": "Gasto",
+          "concepto": "Jardinería Zonas Comunes - Abril",
+          "cantidad": 850.00,
+          "categoria": "Jardinería"
+        },
+        {
+          "id": 24,
+          "fecha": "2025-05-05",
+          "tipo": "Gasto",
+          "concepto": "Seguridad Privada - Abril",
+          "cantidad": 1200.00,
+          "categoria": "Seguridad"
+        },
+        {
+          "id": 25,
+          "fecha": "2025-05-08",
+          "tipo": "Gasto",
+          "concepto": "Electricidad Zonas Comunes - Abril",
+          "cantidad": 268.00,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 26,
+          "fecha": "2025-05-12",
+          "tipo": "Gasto",
+          "concepto": "Agua Zonas Comunes - Abril",
+          "cantidad": 410.00,
+          "categoria": "Suministros"
+        },
+        {
+          "id": 27,
+          "fecha": "2025-05-20",
+          "tipo": "Gasto",
+          "concepto": "Mantenimiento Piscina - Mayo",
+          "cantidad": 450.00,
+          "categoria": "Piscina"
+        },
+        {
+          "id": 28,
+          "fecha": "2025-05-25",
+          "tipo": "Gasto",
+          "concepto": "Jardinería Zonas Comunes - Mayo",
+          "cantidad": 950.00,
+          "categoria": "Jardinería"
+        },
+        {
+          "id": 29,
+          "fecha": "2025-06-05",
+          "tipo": "Gasto",
+          "concepto": "Seguridad Privada - Mayo",
+          "cantidad": 1200.00,
+          "categoria": "Seguridad"
+        },
+        {
+          "id": 30,
+          "fecha": "2025-06-15",
+          "tipo": "Gasto",
+          "concepto": "Mantenimiento Piscina - Junio",
+          "cantidad": 450.00,
+          "categoria": "Piscina"
+        }
+      ],
+      "notas": [
+        "Cuotas de la comunidad trimestrales (Enero, Abril, Julio, Octubre).",
+        "El propietario del Chalet 18 (Pedro Sánchez Díaz) está moroso con la cuota del 2T 2025.",
+        "Se ha renovado el sistema de riego automático en Marzo con una derrama extraordinaria de 4.000€.",
+        "Aumento en el gasto de jardinería y piscina a partir de mayo por el inicio de la temporada de verano."
+      ]
+    }
+  ]
+}
